@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Un pequeño detalle para ti ♡</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+
+<body>
+
+    <!-- Fondo de estrellas -->
+    <div id="stars"></div>
+    <div id="shooting-stars"></div>
+
+    <!-- Canvas para los fuegos artificiales -->
+    <canvas id="fireworks"></canvas>
+
+    <!-- Reproductor de música -->
+    <audio id="backgroundMusic"
+           src="{{ url_for('static', filename='interstellar.mp3') }}"
+           loop preload="auto"></audio>
+
+    <!-- Botón de música -->
+    <button id="musicButton" class="music-button">
+        ♫ Activar música
+    </button>
+
+    <!-- Pantalla inicial -->
+    <main class="main-container">
+
+        <section id="welcomeScreen" class="welcome-screen">
+
+            <div class="small-star">✦</div>
+
+            <p class="intro-text">Un pequeño detalle para ti...</p>
+
+            <h1 class="main-title">
+                ¡Feliz Año Nuevo!
+                <span>2027</span>
+            </h1>
+
+            <p class="welcome-message">
+                Hay personas que hacen especiales nuestros días,
+                y quería comenzar este año dedicándote unas palabras.
+            </p>
+
+            <div class="countdown-container">
+                <p class="countdown-title">
+                    Nuestra cuenta regresiva
+                </p>
+
+                <div id="countdown" class="countdown">
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <small>Días</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <small>Horas</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <small>Minutos</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <small>Segundos</small>
+                    </div>
+                </div>
+
+                <p id="newYearMessage" class="new-year-message">
+                    Que comience un año lleno de cosas bonitas ♡
+                </p>
+            </div>
+
+            <button id="startButton" class="start-button">
+                Abrir mi pequeño detalle
+                <span>♡</span>
+            </button>
+
+            <p class="bottom-note">
+                Hecho con mucho cariño para ti
+            </p>
+
+        </section>
+
+        <!-- Carta -->
+        <section id="letterScreen" class="letter-screen hidden">
+
+            <div class="letter-card">
+
+                <div class="letter-decoration">✧ ♡ ✧</div>
+
+                <p class="letter-subtitle">
+                    Unas palabras para ti
+                </p>
+
+                <h2 class="letter-title">
+                    Para comenzar el 2027...
+                </h2>
+
+                <div id="letterContent" class="letter-content">
+
+                    <p>
+                        Quería dejarte este pequeño detalle para desearte un bonito comienzo de año.
+                    </p>
+
+                    <p>
+                        Espero que este 2027 esté lleno de nuevas metas, experiencias bonitas y muchas razones para sonreír. Que todo eso que te propongas se vaya haciendo realidad y que incluso en los días difíciles nunca te falten motivos para seguir adelante.
+                    </p>
+
+                    <p>
+                        Gracias por los momentos compartidos y por ser parte de mis días. No sé qué nos traerá este nuevo año pero de corazón espero que te pasen cosas muy bonitas porque te las mereces.
+                    </p>
+
+                    <p class="final-greeting">
+                        ¡Feliz 2027 Erick!
+                    </p>
+
+                    <p class="signature">
+                        Te quiere mucho, Abi :3 ♡
+                    </p>
+
+                </div>
+
+                <div class="letter-footer">
+                    ✨ Que este año te regale muchos motivos para sonreír ✨
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='animaciones.js') }}"></script>
+
+</body>
+</html>
